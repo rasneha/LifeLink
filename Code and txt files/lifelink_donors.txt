@@ -1,0 +1,9 @@
+1 "Rafiul Hasan" "Male" "O-" "01700000001" 0 0 1 1794581832
+2 "Nila Sultana" "Female" "A+" "01700000002" 1 1 1 0
+3 "Sabbir Ahmed" "Male" "B+" "01700000003" 2 1 1 0
+4 "Mim Akter" "Female" "O+" "01700000004" 3 1 1 0
+5 "Tareq Aziz" "Male" "AB+" "01700000005" 4 1 1 0
+6 "Joya Roy" "Female" "A-" "01700000006" 5 0 1 0
+7 "Imran Hossain" "Male" "B-" "01700000007" 4 1 0 0
+8 "Lamia Rahman" "Female" "O+" "01700000008" 5 1 1 0
+9 "Md. Niloy" "Male" "B-" "01876396727" 5 1 1 0
